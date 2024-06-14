@@ -1,0 +1,3 @@
+Welcome to the 1236 wiki!
+
+The Client is a key part of the Rivalz infrastructure responsible for maintaining the network and users contributing their resources to power the DePIN. During the incentivized testnet you will be rewarded with points counting towards your $RIZ airdrop amount and the posibility to get whitelisted for our node sale.
